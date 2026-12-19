@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplicação de gestão e taskFlow.">
+
+
+    <title>TaskFlow - Gestão de tarefas</title>
+</head>
+
+
+<body>
+<header>
+    <h1>TaskFlow</h1>
+    <p>Organize suas tarefas de forma simples.</p>
+</header>
+
+<nav> 
+   <a href="#inicio">Inicio</a>
+
+   <a href="#tarefas">minhas tarefas</a>
+
+   <a href="#nova-tarefa">adicionar tarefa</a>
+
+</nav>
+<main>
+    
+
+    <section id="inicio">
+        <h2>Bem-vindo ao TaskFlow</h2>
+        <p>Organize suas tarefas de forma simples . </p>
+    </section>
+
+    <section id="tarefas">
+        <h2>Minhas tarefas</h2>
+        <p>Acompanhe e organize suas atividades.</p>
+    </section>
+
+    <section id="nova-tarefa">
+        <h2>Adicionar nova tarefa</h2>
+
+    <form>
+
+       <label for="titulo">Titulo da tarefa:</label>
+       <input type="text" id="titulo" name="titulo" required>
+
+       <label for="descricao">Descrição da tarefa:</label>
+       <textarea id="descricao" name="descricao" required></textarea>
+
+       <label for="prazo">Data limite:</label>
+       <input type="date" id="prazo" name="prazo" required>
+
+       <label for="prioridade">prioridade:</label>
+       <select id="prioridade" name="prioridade" required>
+          
+           <option value="">Selecione a Prioridade</option>
+           <option value="baixa">Baixa</option>
+           <option value="media">Média</option>
+           <option value="alta">Alta</option>
+
+       </select>
+
+    </form>
+
+    </section>
+
+    
+</main>
+
+
+</body>
+
+</html>
